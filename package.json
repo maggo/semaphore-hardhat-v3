@@ -1,0 +1,21 @@
+{
+  "name": "onchain-voting-game",
+  "version": "1.0.0",
+  "type": "module",
+  "packageManager": "pnpm@10.18.1+sha512.77a884a165cbba2d8d1c19e3b4880eee6d2fcabd0d879121e282196b80042351d5eb3ca0935fa599da1dc51265cc68816ad2bddd2a2de5ea9fdf92adbec7cd34",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ignition": "^3.0.3",
+    "@nomicfoundation/hardhat-toolbox-viem": "^5.0.0",
+    "@semaphore-protocol/core": "^4.13.1",
+    "@semaphore-protocol/hardhat": "^4.13.1",
+    "@types/node": "^22.18.8",
+    "forge-std": "github:foundry-rs/forge-std#v1.9.4",
+    "hardhat": "^3.0.6",
+    "typescript": "~5.9.3",
+    "viem": "^2.38.0"
+  },
+  "dependencies": {
+    "@semaphore-protocol/contracts": "^4.13.1",
+    "poseidon-solidity": "^0.0.5"
+  }
+}
